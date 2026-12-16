@@ -1,0 +1,9 @@
+{
+  "name": "swade-arnok-westmarches",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/unit/*.test.js",
+    "check": "find scripts tests -name '*.js' -exec node --check {} ';'"
+  }
+}

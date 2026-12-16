@@ -1,0 +1,16 @@
+{
+  "id": "swade-arnok-westmarches",
+  "title": "SWADE Arnok's West Marches",
+  "description": "Macros de la campagne West Marches de Ferremont (boutique, temps libre, butin d'expédition) réunies dans un module, appelées par SAW.run(\"…\").",
+  "version": "0.1.0",
+  "url": "https://github.com/Torgan-net/swade-arnok-westmarches",
+  "manifest": "https://github.com/Torgan-net/swade-arnok-westmarches/releases/latest/download/module.json",
+  "download": "https://github.com/Torgan-net/swade-arnok-westmarches/releases/download/v0.1.0/module.zip",
+  "bugs": "https://github.com/Torgan-net/swade-arnok-westmarches/issues",
+  "authors": [{ "name": "Arnok" }],
+  "compatibility": { "minimum": "14", "verified": "14" },
+  "relationships": {
+    "systems": [{ "id": "swade", "type": "system", "compatibility": { "minimum": "6.0" } }]
+  },
+  "esmodules": ["scripts/main.js"]
+}
