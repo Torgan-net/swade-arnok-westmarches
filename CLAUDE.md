@@ -3,7 +3,7 @@
 Module Foundry VTT **v14** pour le système **SWADE 6.x**, qui réunit les macros de la campagne **West Marches de Ferremont**. Module frère de `swade-arnoks-macros` (SAM, macros hors univers), construit sur le même modèle. Usage personnel d'Arnok (Torgan.net).
 
 - Identifiant : `swade-arnok-westmarches` · titre : SWADE Arnok's West Marches · alias global : `SAW`.
-- Dépôt prévu : `Torgan-net/swade-arnok-westmarches` (pas encore créé au 16/12/2026).
+- Dépôt : `Torgan-net/swade-arnok-westmarches` (public). Release v0.1.0 publiée le 16/12/2026 ; manifeste : `https://github.com/Torgan-net/swade-arnok-westmarches/releases/latest/download/module.json`. Push : `git config http.sslBackend schannel` si OpenSSL refuse le certificat (constaté le 16/12/2026).
 - Version courante : voir `module.json`.
 - **Langue de travail : français, vouvoiement.** Terminologie VF officielle de SWADE.
 
